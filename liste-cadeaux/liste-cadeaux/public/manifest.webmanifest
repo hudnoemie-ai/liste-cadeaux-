@@ -1,0 +1,9 @@
+{
+  "name": "Nos listes de cadeaux",
+  "short_name": "Cadeaux",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f1",
+  "theme_color": "#6f8b6a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
