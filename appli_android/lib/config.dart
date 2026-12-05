@@ -1,7 +1,3 @@
-// À remplir avec les valeurs de ton projet Supabase
-// (Project Settings → API). La clé "anon public" est faite pour être publique.
-const supabaseUrl = 'A_REMPLACER_URL';
-const supabaseAnonKey = 'A_REMPLACER_CLE';
-
-bool get configOk =>
-    !supabaseUrl.contains('A_REMPLACER') && !supabaseAnonKey.contains('A_REMPLACER');
+const supabaseUrl = 'https://tbcbhjchnfadyflmaffx.supabase.co';
+const supabaseAnonKey = 'sb_publishable_Fyql4HBw2uqyHqi200MrqA_ynmtDzW2';
+bool get configOk => !supabaseUrl.contains('A_REMPLACER') && !supabaseAnonKey.contains('A_REMPLACER');
